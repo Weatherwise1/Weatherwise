@@ -3,61 +3,61 @@
   "observationType": "hardware",
   "temp": 23,
   "expectedTempRange": {
-    "min": 20,
-    "max": 23
+    "min": 23,
+    "max": 25
   },
   "ensembleMetrics": {
-    "tempMean": 21.6,
-    "tempMedian": 22.4,
-    "tempSpread": 4.2,
-    "tempP10": 19.8,
-    "tempP25": 21.2,
-    "tempP75": 22.9,
-    "tempP90": 22.9
+    "tempMean": 24.3,
+    "tempMedian": 24.4,
+    "tempSpread": 2.2,
+    "tempP10": 23.4,
+    "tempP25": 23.8,
+    "tempP75": 24.9,
+    "tempP90": 25.1
   },
-  "humidity": 64,
-  "wind": 3,
+  "humidity": 60,
+  "wind": 8,
   "chanceOfRain": 0,
   "condition": "cloudy",
-  "isDay": true,
+  "isDay": false,
   "high": 31.1,
-  "low": 16.7,
+  "low": 17.3,
   "confidence": "medium",
   "rainAgreement": "all_dry",
-  "uv": 4,
-  "feelsLike": 24,
+  "uv": 3,
+  "feelsLike": 23,
   "airQuality": 3,
   "sourcesUsed": [
+    "Open-Meteo ICON",
     "Open-Meteo GFS",
     "Open-Meteo ECMWF",
-    "Open-Meteo ICON",
     "WeatherAPI"
   ],
   "sourcesFailed": [
     "Tomorrow.io"
   ],
   "sourcesMeta": {
+    "Open-Meteo ICON": {
+      "type": "model",
+      "validTime": "2026-12-08T19:30",
+      "ageMinutes": 0
+    },
     "Open-Meteo GFS": {
       "type": "model",
-      "validTime": "2026-12-08T08:15",
+      "validTime": "2026-12-08T19:30",
       "ageMinutes": 0
     },
     "Open-Meteo ECMWF": {
       "type": "model",
-      "validTime": "2026-12-08T08:15",
-      "ageMinutes": 0
-    },
-    "Open-Meteo ICON": {
-      "type": "model",
-      "validTime": "2026-12-08T08:15",
+      "validTime": "2026-12-08T19:30",
       "ageMinutes": 0
     },
     "WeatherAPI": {
       "type": "hardware",
-      "validTime": "2026-12-08 08:15",
+      "validTime": "2026-12-08 19:30",
       "ageMinutes": 0
     }
   },
   "stale": false,
-  "generatedAt": "2026-12-08T02:56:15.774Z"
+  "generatedAt": "2026-12-08T14:14:54.941Z"
 }
