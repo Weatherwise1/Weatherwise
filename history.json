@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "expectedTempRange": {
-      "min": 19,
-      "max": 20
-    },
-    "observedTemp": 19
-  },
-  {
     "date": "2026-12-06",
     "expectedTempRange": {
       "min": 24,
@@ -110,5 +102,13 @@
       "max": 28
     },
     "observedTemp": 28
+  },
+  {
+    "date": "2026-12-19",
+    "expectedTempRange": {
+      "min": 20,
+      "max": 21
+    },
+    "observedTemp": 19
   }
 ]
