@@ -1,63 +1,63 @@
 {
   "city": "Hyderabad",
   "observationType": "hardware",
-  "temp": 28,
+  "temp": 21,
   "expectedTempRange": {
-    "min": 28,
-    "max": 28
+    "min": 21,
+    "max": 23
   },
   "ensembleMetrics": {
-    "tempMean": 28.1,
-    "tempMedian": 28.15,
-    "tempSpread": 0.8,
-    "tempP10": 27.7,
-    "tempP25": 27.8,
-    "tempP75": 28.4,
-    "tempP90": 28.4
+    "tempMean": 21.9,
+    "tempMedian": 21.8,
+    "tempSpread": 2.6,
+    "tempP10": 20.7,
+    "tempP25": 20.8,
+    "tempP75": 22.9,
+    "tempP90": 23.2
   },
-  "humidity": 30,
-  "wind": 7,
+  "humidity": 60,
+  "wind": 8,
   "chanceOfRain": 0,
   "condition": "cloudy",
-  "isDay": true,
-  "high": 30.2,
+  "isDay": false,
+  "high": 30,
   "low": 14.9,
-  "confidence": "high",
+  "confidence": "medium",
   "rainAgreement": "all_dry",
-  "uv": 7,
-  "feelsLike": 26,
-  "airQuality": 2,
+  "uv": 3,
+  "feelsLike": 20,
+  "airQuality": 3,
   "sourcesUsed": [
-    "Open-Meteo ICON",
     "Open-Meteo ECMWF",
-    "WeatherAPI",
-    "Open-Meteo GFS"
+    "Open-Meteo ICON",
+    "Open-Meteo GFS",
+    "WeatherAPI"
   ],
   "sourcesFailed": [
     "Tomorrow.io"
   ],
   "sourcesMeta": {
-    "Open-Meteo ICON": {
-      "type": "model",
-      "validTime": "2026-12-22T12:30",
-      "ageMinutes": 0
-    },
     "Open-Meteo ECMWF": {
       "type": "model",
-      "validTime": "2026-12-22T12:30",
+      "validTime": "2026-12-22T20:15",
       "ageMinutes": 0
     },
-    "WeatherAPI": {
-      "type": "hardware",
-      "validTime": "2026-12-22 12:15",
+    "Open-Meteo ICON": {
+      "type": "model",
+      "validTime": "2026-12-22T20:15",
       "ageMinutes": 0
     },
     "Open-Meteo GFS": {
       "type": "model",
-      "validTime": "2026-12-22T12:30",
+      "validTime": "2026-12-22T20:15",
+      "ageMinutes": 0
+    },
+    "WeatherAPI": {
+      "type": "hardware",
+      "validTime": "2026-12-22 20:15",
       "ageMinutes": 0
     }
   },
   "stale": false,
-  "generatedAt": "2026-12-22T07:01:01.381Z"
+  "generatedAt": "2026-12-22T14:56:39.085Z"
 }
