@@ -1,32 +1,32 @@
 {
   "city": "Hyderabad",
   "observationType": "hardware",
-  "temp": 19,
+  "temp": 28,
   "expectedTempRange": {
-    "min": 17,
-    "max": 19
+    "min": 27,
+    "max": 28
   },
   "ensembleMetrics": {
-    "tempMean": 18.2,
-    "tempMedian": 18.4,
-    "tempSpread": 2.1,
-    "tempP10": 17.3,
-    "tempP25": 17.8,
-    "tempP75": 18.8,
-    "tempP90": 19
+    "tempMean": 27.6,
+    "tempMedian": 27.700000000000003,
+    "tempSpread": 1.4,
+    "tempP10": 27.1,
+    "tempP25": 27.4,
+    "tempP75": 27.9,
+    "tempP90": 28.1
   },
-  "humidity": 91,
-  "wind": 10,
+  "humidity": 38,
+  "wind": 13,
   "chanceOfRain": 0,
   "condition": "cloudy",
   "isDay": true,
   "high": 28.6,
   "low": 17,
-  "confidence": "medium",
+  "confidence": "high",
   "rainAgreement": "all_dry",
-  "uv": 3,
-  "feelsLike": 19,
-  "airQuality": 3,
+  "uv": 5,
+  "feelsLike": 26,
+  "airQuality": 2,
   "sourcesUsed": [
     "Open-Meteo ECMWF",
     "Open-Meteo GFS",
@@ -39,25 +39,25 @@
   "sourcesMeta": {
     "Open-Meteo ECMWF": {
       "type": "model",
-      "validTime": "2026-12-24T07:15",
+      "validTime": "2026-12-24T14:15",
       "ageMinutes": 0
     },
     "Open-Meteo GFS": {
       "type": "model",
-      "validTime": "2026-12-24T07:15",
+      "validTime": "2026-12-24T14:15",
       "ageMinutes": 0
     },
     "Open-Meteo ICON": {
       "type": "model",
-      "validTime": "2026-12-24T07:15",
+      "validTime": "2026-12-24T14:15",
       "ageMinutes": 0
     },
     "WeatherAPI": {
       "type": "hardware",
-      "validTime": "2026-12-24 07:15",
+      "validTime": "2026-12-24 14:00",
       "ageMinutes": 0
     }
   },
   "stale": false,
-  "generatedAt": "2026-12-24T01:53:18.747Z"
+  "generatedAt": "2026-12-24T08:45:31.190Z"
 }
